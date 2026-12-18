@@ -1,0 +1,11 @@
+{
+  "repository": "gtema/openstack",
+  "ref": "main",
+  "commit": "15e60c49810754575cabf5f7023b4df164f459c0",
+  "source_dir": "openstack_types/data/placement",
+  "source_path": "openstack_types/data/placement/v1.39.yaml",
+  "versioned": true,
+  "sha256": "7409cb28a512635752be8509cb5a9540cd20b4d7a297b3f14a786c48554b0ee0",
+  "spec_version": "1.39",
+  "title": "OpenStack Placement API"
+}
