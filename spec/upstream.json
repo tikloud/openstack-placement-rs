@@ -8,5 +8,6 @@
   "sha256": "7409cb28a512635752be8509cb5a9540cd20b4d7a297b3f14a786c48554b0ee0",
   "spec_version": "1.39",
   "title": "OpenStack Placement API",
-  "openstack_release": "2026.2"
+  "openstack_release": "2026.2",
+  "openstack_service_version": "16.0.0"
 }
